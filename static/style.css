@@ -1,0 +1,38 @@
+:root {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #e9eef8;
+  background: #101827;
+}
+* { box-sizing: border-box; }
+body { margin: 0; min-height: 100vh; padding: 32px 16px; }
+.container { max-width: 760px; margin: 0 auto; }
+header { text-align: center; margin: 28px 0 30px; }
+.eyebrow { color: #72a7ff; font-size: 0.75rem; font-weight: 700; letter-spacing: 0.13em; }
+h1 { font-size: clamp(2rem, 5vw, 3rem); margin: 10px 0; }
+.intro { color: #aebbd0; line-height: 1.6; }
+.panel { background: #1b2638; border: 1px solid #2c3a50; border-radius: 16px; padding: 24px; margin: 18px 0; }
+label { display: block; font-weight: 700; margin-bottom: 10px; }
+.input-row { display: flex; gap: 10px; }
+input { flex: 1; min-width: 0; background: #101827; color: #fff; border: 1px solid #3a4a64; border-radius: 9px; padding: 14px; font-size: 1rem; }
+button { border: 0; border-radius: 9px; padding: 0 20px; background: #3478f6; color: white; font-weight: 700; cursor: pointer; }
+button:hover { background: #2465df; }
+button:disabled { opacity: 0.65; cursor: wait; }
+.hint, .disclaimer { color: #9eacc2; font-size: 0.88rem; line-height: 1.5; }
+.error { color: #ff9c9c; min-height: 1em; }
+.hidden { display: none; }
+.result-heading { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+h2 { margin: 5px 0; }
+.score { font-size: 2rem; font-weight: 700; color: #fff; }
+.score small { font-size: 1rem; color: #9eacc2; }
+.meter { height: 10px; background: #344258; border-radius: 99px; overflow: hidden; margin: 18px 0; }
+.meter-fill { height: 100%; width: 0; background: #45c18a; transition: width 250ms ease; }
+.results[data-risk="Medium"] .meter-fill { background: #f0b64b; }
+.results[data-risk="High"] .meter-fill { background: #f06b70; }
+h3 { margin-top: 24px; }
+li { margin: 9px 0; line-height: 1.5; }
+footer { text-align: center; color: #71819a; font-size: 0.85rem; padding: 24px 0; }
+@media (max-width: 560px) {
+  .input-row { flex-direction: column; }
+  button { min-height: 48px; }
+  .panel { padding: 18px; }
+}

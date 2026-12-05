@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Phishing URL Checker</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>Phishing URL Checker</h1>
+      <p class="intro">Check a link for common warning signs before deciding whether to visit it.</p>
+    </header>
+
+    <section class="panel">
+      <label for="urlInput">URL to analyse</label>
+      <div class="input-row">
+        <input id="urlInput" type="text" placeholder="https://example.com" autocomplete="off">
+        <button id="scanButton">Scan URL</button>
+      </div>
+      <p class="hint">This demo checks the URL's text only. It does not open the website.</p>
+      <p id="errorMessage" class="error" role="alert"></p>
+    </section>
+
+    <section id="results" class="panel results hidden" aria-live="polite">
+      <div class="result-heading">
+        <div>
+          <p class="eyebrow">SCAN RESULT</p>
+          <h2 id="riskLabel">Risk level</h2>
+        </div>
+        <div class="score"><span id="scoreValue">0</span><small>/100</small></div>
+      </div>
+      <div class="meter" aria-label="Risk score">
+        <div id="meterFill" class="meter-fill"></div>
+      </div>
+      <p id="summary"></p>
+      <h3>Findings</h3>
+      <ul id="findingsList"></ul>
+      <p class="disclaimer">A low score does not mean a website is definitely safe. Be careful with unexpected links.</p>
+    </section>
+
+    <footer>Phishing URL Checker · Natsai Jambwa</footer>
+  </main>
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
