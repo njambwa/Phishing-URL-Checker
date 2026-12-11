@@ -13,7 +13,7 @@ from db import init_db, save_scan
 from detector import analyse_url
 from phishtank import check_phishtank
 
-app = Flask(__name__)
+app = Flask(__name__, static_folder="public", static_url_path="")
 init_db()
 
 
