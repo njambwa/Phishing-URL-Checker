@@ -1,3 +1,6 @@
+#   SQLite keeps everything in one file, scans.db, next to the code.
+#   init_db() creates the "scans" table the first time the app runs.
+#   save_scan() adds one row per scan: website name, score, risk level, whether PhishTank listed it, and the time.
 import sqlite3
 from contextlib import closing
 from pathlib import Path
