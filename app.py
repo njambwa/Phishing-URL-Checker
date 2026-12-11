@@ -1,3 +1,10 @@
+#   Starts a small web server on my own computer (http://127.0.0.1:5000).
+#   Route "/"         -> sends the web page (templates/index.html) to the browser.
+#   Route "/api/scan" -> receives a link from the page and does 3 things:
+#       1. Checks the link's text with my own rules (detector.py)
+#       2. Asks PhishTank if the link is a known phishing site (phishtank.py)
+#       3. Saves a small record of the scan in my database (db.py)
+#   Then it sends the result back to the page as JSON.
 from urllib.parse import urlparse
 
 from flask import Flask, render_template, request, jsonify

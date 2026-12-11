@@ -1,2 +1,6 @@
+# requirements.txt - the extra Python packages the project needs.
+# Install them all with: python -m pip install -r requirements.txt
+#   Flask    - runs the web server
+#   requests - lets the app talk to PhishTank
 Flask>=3.0,<4.0
 requests>=2.31

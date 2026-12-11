@@ -1,3 +1,6 @@
+#   Sends the link to PhishTank and asks: "Is this a verified phishing site?"
+#   Returns whether the check worked ("checked") and whether the link was found on the list ("listed").
+#   If PhishTank is slow, down or rate-limited, it gives up after 5 seconds so the app still works using only my own rules.
 import base64
 import os
 
